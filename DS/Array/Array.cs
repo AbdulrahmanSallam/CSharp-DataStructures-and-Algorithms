@@ -57,6 +57,7 @@ public class Array
 
     public void Print()
     {
+        if (_items.Length <= 0) return;
         var result = "[";
 
         for (int i = 0; i < Length; i++)
